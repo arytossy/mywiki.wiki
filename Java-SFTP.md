@@ -6,4 +6,5 @@ javaでSSH周りの実装をするライブラリ
 - 鍵認証の場合、アルゴリズムはrsaしか対応していないよう
 
 - OpenSSH 7.8以上だとssh-keygenで作られる鍵ファイルのヘッダが、JSchで対応していない  
-=>"-m pem"オプションで鍵を生成する必要あり。
+=>"-m pem"オプションで鍵を生成する必要あり。  
+[参考リンク](https://mkyong.com/java/jsch-invalid-privatekey-exception/)
