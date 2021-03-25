@@ -1,7 +1,7 @@
 ## JSch
 javaでSSH周りの実装をするライブラリ
 
-[サンプル](https://simplesolution.dev/spring-boot-sftp
+[サンプル](https://simplesolution.dev/spring-boot-sftp-file-transfer-using-jsch-java-library/)
 
 - 鍵認証の場合、アルゴリズムはrsaしか対応していないよう
 
