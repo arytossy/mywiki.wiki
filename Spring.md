@@ -7,3 +7,7 @@
 [ドキュメント](https://spring.pleiades.io/spring-integration/reference/html/sftp.html)  
 [サンプル](https://dzone.com/articles/spring-integration-sftp-upload-example-using-key-b)  
 内部的にはJSchライブラリを使用している
+
+## Spring Retry
+[integrationのドキュメント](https://spring.pleiades.io/spring-integration/reference/html/handler-advice.html#retry-advice)
+[サンプル](http://pppurple.hatenablog.com/entry/2019/01/22/232318)
