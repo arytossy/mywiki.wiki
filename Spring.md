@@ -1,3 +1,7 @@
+## Spring 概観
+[Spring での責務についてまず見てほしい一枚の絵 - Qiita](https://qiita.com/yo1000/items/a6acbf5f454a7f53aef9)  
+[Spring初学者が最初に知るべき責務とレイヤー | 壁にでも話してろ](https://www.yo1000.com/spring-responsibilities)
+
 ## Spring Integration
 #### SFTP adapter
 [ドキュメント](https://spring.pleiades.io/spring-integration/reference/html/sftp.html)  
