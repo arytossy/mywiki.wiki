@@ -1,3 +1,10 @@
+## Reflection API
+クラスのメタデータを扱う
+
+[参考1](http://pppurple.hatenablog.com/entry/2016/08/01/225120)
+
+[参考2](https://tyfkda.github.io/blog/2013/08/24/java-reflection.html)
+
 ## JSch
 javaでSSH周りの実装をするライブラリ
 
