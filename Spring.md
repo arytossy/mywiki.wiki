@@ -11,3 +11,6 @@
 ## Spring Retry
 [integrationのドキュメント](https://spring.pleiades.io/spring-integration/reference/html/handler-advice.html#retry-advice)  
 [サンプル](http://pppurple.hatenablog.com/entry/2019/01/22/232318)
+
+## プロパティファイルの参照方法
+[@Valueにデフォルト値を設定する](https://qiita.com/kazuki43zoo/items/e60eda11980e04ac61b3)
