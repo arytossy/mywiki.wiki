@@ -13,4 +13,5 @@
 [サンプル](http://pppurple.hatenablog.com/entry/2019/01/22/232318)
 
 ## プロパティファイルの参照方法
+[Qiita記事](https://qiita.com/kazuki43zoo/items/0ce92fce6d6f3b7bf8eb)  
 [@Valueにデフォルト値を設定する](https://qiita.com/kazuki43zoo/items/e60eda11980e04ac61b3)
