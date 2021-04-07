@@ -16,7 +16,7 @@ JschのConfigで、"server_host_key"の値にアルゴリズムを列挙する�
 
 - OpenSSH 7.8以上だとssh-keygenで作られる鍵ファイルのヘッダが、JSchで対応していない  
 =>"-m pem"オプションで鍵を生成する必要あり。  
-[参考リンク](https://mkyong.com/java/jsch-invalid-privatekey-exception/)
+[参考リンク](https://mkyong.com/java/jsch-invalid-privatekey-exception/)  
 [参考リンク(Qiita)](https://qiita.com/working-cat/items/027a723de43f90f6726a)
 
 ## Zip圧縮
