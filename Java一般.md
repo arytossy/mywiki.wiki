@@ -21,3 +21,40 @@ JschのConfigで、"server_host_key"の値にアルゴリズムを列挙する�
 
 ## Zip圧縮
 [サンプル](https://itsakura.com/java-writezip)
+
+
+### SFTP 公開鍵認証に使う秘密鍵について
+
+Spring integration SFTPアダプターが内部的に使用しているライブラリ：[Jsch](http://www.jcraft.com/jsch/)  
+
+OpenSSH 7.8以降の`ssh-keygen`で生成される秘密鍵は  
+OPENSSH形式のフォーマットがデフォルト  
+以下のヘッダで始まる
+```
+-----BEGIN OPENSSH PRIVATE KEY-----
+```
+
+しかし、JschではOPENSSH形式のフォーマットに対応していない  
+公開鍵認証に使用する秘密鍵はPEM形式のフォーマットである必要がある  
+RSA鍵の場合は以下のヘッダで始まる  
+```
+-----BEGIN RSA PRIVATE KEY-----
+```
+
+OpenSSH 7.8以降の`ssh-keygen`で鍵を生成する場合はPEM形式で作成すること  
+```
+# ssh-keygen -m pem
+```
+
+既にOPENSSH形式で生成してしまっている場合は以下のcommandでフォーマットをPEM形式に変換する  
+鍵の中身自体は変わらないので、サーバに上げなおさなくてもそのまま認証に使える
+```
+# ssh-keygen -p -N "" -m pem -f <対象の秘密鍵ファイル>
+```
+パーミッションが開きすぎ！と怒られるときは700に変更
+```
+# chmod 700 <対象の秘密鍵ファイル>
+```
+
+
+### 開発環境周りのTODO:
