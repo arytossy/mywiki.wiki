@@ -22,5 +22,7 @@
 ## Spring Boot Test
 [参考Qiita](https://qiita.com/a-pompom/items/3f834119c756e5286730)
 
-## Spring Boot Web
+## Spring Boot Web (Spring MVC)
 [エラーハンドリング](https://qiita.com/haseesah/items/6b0f0fcfe681734e2617)
+
+[404のフロー](https://javazuki.com/articles/spring-mvc-and-boot-404-process.html)
