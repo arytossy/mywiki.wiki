@@ -14,3 +14,7 @@
 | TD2 | TD4 |
 
 | あ | い |
+
+# シェルスクリプト
+## test [ ]
+[man page](https://linuxjm.osdn.jp/html/GNU_sh-utils/man1/test.1.html)
