@@ -32,3 +32,15 @@ fi
 ```
 ワンライナー  
 `if ...; then ...; elif ...; then ...; else ...; fi`
+
+## here document
+```
+cat << EOS > output.txt
+...
+...
+...
+EOS
+```
+- `EOS`は何でもいい
+- 最後の`EOS`は前後に何もあってはいけない
+- 
