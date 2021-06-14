@@ -30,4 +30,5 @@ else
   <処理>
 fi
 ```
-ワンライナー：`if ...; then ...; elif ...; then ...; else ...; fi`
+ワンライナー. 
+`if ...; then ...; elif ...; then ...; else ...; fi`
