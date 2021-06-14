@@ -19,4 +19,15 @@
 ## test ([ ... ])
 [man page](https://linuxjm.osdn.jp/html/GNU_sh-utils/man1/test.1.html)
 ## if
-#### if ... ; then ... ; elif ... ; else ... ; fi
+```
+if <条件式>
+then
+  <処理>
+elif <条件式>
+then
+  <処理>
+else
+  <処理>
+fi
+```
+ワンライナー：`if ...; then ...; elif ...; then ...; else ...; fi`
