@@ -16,6 +16,8 @@
 | あ | い |
 
 # シェルスクリプト
+## 参考
+[シェルスクリプトの罠を避ける三つの tips](https://qiita.com/magicant/items/f3554274ee500bddaca8)
 ## test ([ ... ])
 [man page](https://linuxjm.osdn.jp/html/GNU_sh-utils/man1/test.1.html)
 ## if
