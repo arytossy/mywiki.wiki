@@ -13,5 +13,5 @@
 ### Java
 - Java Extension Pack: `vscjava.vscode-java-pack`
 - Spring Boot: `pivotal.vscode-boot-dev-pack`
-- Lombokアノテーションサポート: `gabrielbb.vscode-lombok
+- Lombokアノテーションサポート: `gabrielbb.vscode-lombok`
 ### PHP
