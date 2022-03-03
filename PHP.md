@@ -17,8 +17,25 @@ foreach ($array as $item) {
     // $array の各要素が $item に代入されるが、
     // $item は $array[2] を参照しているので、
     // $array[2] = 各要素 も同時に行われる
-    echo $item . PHP_EOL;
+    echo $item . " ";
 }
 
+// 期待される結果：10 20 20
+// $array[2] の値が最終的に $array[1] の値になっている。
+```
+対策↓
+```
+$array = [1, 2, 3];
 
+foreach ($array as $index => $item) {
+    $item *= 10;
+    // インデックスを使って明示的に配列を操作する
+    $array[$index] = $item;
+}
+
+foreach ($array as $item) {
+    echo $item . " ";
+}
+
+// 期待される結果：10 20 30
 ```
