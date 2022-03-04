@@ -4,7 +4,7 @@
 
 [letについて：MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/let)
 
-- ブロックスコープ
+### ブロックスコープ
 
 `var`はブロックスコープのローカル変数に**ならない**
 `let`はブロックスコープのローカル変数になる
@@ -22,6 +22,10 @@ function hoge() {
 console.log(varVar);    // => Error
 console.log(letVar);    // => Error
 ```
+
+### for文初期化部分
+
+
 
 # React
 
