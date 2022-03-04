@@ -1,6 +1,6 @@
-## 注意すべき特徴
+# 注意すべき特徴
 
-### `var` と `let`
+## `var` と `let`
 
 [letについて：MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/let)
 
@@ -8,6 +8,7 @@
 
 `var`はブロックスコープのローカル変数に**ならない**
 `let`はブロックスコープのローカル変数になる
+
 ```
 function hoge() {
     if (condition) {
@@ -22,6 +23,8 @@ console.log(varVar);    // => Error
 console.log(letVar);    // => Error
 ```
 
-## React
-### create-react-app
+# React
+
+## create-react-app
+
 [Creating a React App… From Scratch](https://blog.usejournal.com/creating-a-react-app-from-scratch-f3c693b84658)
