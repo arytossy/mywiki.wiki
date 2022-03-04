@@ -11,7 +11,7 @@ foreach ($array as $item) {
     // なにか処理
 }
 
-// この時点で、$item は '3' である。
+// この時点で、$item は $array の最後の値を持っている。
 echo $item;   // => 3
 ```
 
