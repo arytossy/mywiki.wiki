@@ -62,6 +62,19 @@ for (const constVal of arr) {
 console.log(constVal);    // => Error
 ```
 
+### 宣言前の挙動
+
+- `var`は宣言前でも**参照はできる**
+- `let`は宣言前は参照できない
+
+```
+console.log(varVar);    // => undefined
+console.log(letVar);    // => Error
+
+var varVar = 1;
+let letVar = 2;
+```
+
 # React
 
 ## create-react-app
