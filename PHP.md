@@ -1,3 +1,20 @@
+# 注意すべき特徴
+
+## foreach での各要素を受けとる変数のスコープ
+
+foreach の 'as $hoge' の $hoge は、foreach ブロックのローカル変数*ではない！*
+
+```
+$array = [1, 2, 3];
+
+foreach ($array as $item) {
+    // なにか処理
+}
+
+// この時点で、$item は '3' である。
+echo $item;   // => 3
+```
+
 # アンチパターン
 
 ## foreach での参照渡し
