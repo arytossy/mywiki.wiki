@@ -15,6 +15,39 @@ foreach ($array as $item) {
 echo $item;   // => 3
 ```
 
+## 配列の順番と整数添え字
+
+[PHP公式ドキュメント](https://www.php.net/manual/ja/language.types.array.php)
+
+> PHP の配列は、実際には順番付けられたマップです。
+
+PHPでは**連想配列しかない**と考えるといいかも。
+keyなしで配列を定義したとしても、自動で整数のkeyが振られる。
+keyとは別に順序も保持している。
+
+```
+// keyなしで定義すると、0始まりの整数添え字が振られる
+$arr = ["a", "b", "c"];
+var_dump($arr1);    // => ([0]=>"a", [1]=>"b", [2]=>"c")
+
+// 添え字を指定しても、順序は追加した順
+$shuffled[1] = $arr[1];    // "b"
+$shuffled[0] = $arr[0];    // "a"
+$shuffled[2] = $arr[2];    // "c"
+var_dump($arr2);    // => ([1]=>"b", [0]=>"a", [2]=>"c")
+
+// foreach は**順序**で繰り返す
+foreach ($arr2 as $index => $val) {
+    echo $index . ":" . $val . " ";
+}
+// => 1:b 0:a 2:c
+
+// 添え字と値はいつも一対
+echo $shuffled[0];    // => a
+echo $shuffled[1];    // => b
+echo $shuffled[2];    // => c
+```
+
 # アンチパターン
 
 ## foreach での参照渡し
