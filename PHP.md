@@ -28,16 +28,16 @@ keyとは別に順序も保持している。
 ```
 // keyなしで定義すると、0始まりの整数添え字が振られる
 $arr = ["a", "b", "c"];
-var_dump($arr1);    // => ([0]=>"a", [1]=>"b", [2]=>"c")
+var_dump($arr);    // => ([0]=>"a", [1]=>"b", [2]=>"c")
 
 // 添え字を指定しても、順序は追加した順
 $shuffled[1] = $arr[1];    // "b"
 $shuffled[0] = $arr[0];    // "a"
 $shuffled[2] = $arr[2];    // "c"
-var_dump($arr2);    // => ([1]=>"b", [0]=>"a", [2]=>"c")
+var_dump($shuffled);    // => ([1]=>"b", [0]=>"a", [2]=>"c")
 
 // foreach は**順序**で繰り返す
-foreach ($arr2 as $index => $val) {
+foreach ($shuffled as $index => $val) {
     echo $index . ":" . $val . " ";
 }
 // => 1:b 0:a 2:c
