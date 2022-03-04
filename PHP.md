@@ -2,7 +2,7 @@
 
 ## foreach での各要素を受けとる変数のスコープ
 
-foreach の as 後の変数は、foreach ブロックのローカル変数*ではない！*
+foreach の as 後の変数は、foreach ブロックのローカル変数**ではない！**
 
 ```
 $array = [1, 2, 3];
