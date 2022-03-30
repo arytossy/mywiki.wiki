@@ -1,5 +1,32 @@
 # 注意すべき特徴
 
+## 比較演算子「==」
+
+[公式ドキュメント：比較演算子](https://www.php.net/manual/ja/language.operators.comparison.php)
+
+> $a == $b	等しい	型の相互変換をした後で $a が $b に等しい時に true。
+
+**※特に(個人的には)NULLとの比較に注意！**
+
+```
+php > echo (0 == null) ? "yes" : "no";
+yes
+php > echo ("" == null) ? "yes" : "no";
+yes
+php > echo ([] == null) ? "yes" : "no";
+yes
+php > echo (0 === null) ? "yes" : "no";
+no
+php > echo ("" === null) ? "yes" : "no";
+no
+php > echo ([] === null) ? "yes" : "no";
+no
+php > echo (null === null) ? "yes" : "no";
+yes
+```
+
+※関連して、いろいろな比較について注意しよう。[公式ドキュメント：PHP型の比較表](https://www.php.net/manual/ja/types.comparisons.php)
+
 ## foreach での各要素を受けとる変数のスコープ
 
 foreach の as 後の変数は、foreach ブロックのローカル変数**ではない！**
